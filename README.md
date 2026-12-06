@@ -29,6 +29,10 @@ Both use the [shared skills](.agents/skills/) and [project instructions](AGENTS.
 
 ## Changelog
 
+### 2026.12.06.1
+
+- Added an incorrect-answer review mode that resets answers for retry and keeps unresolved mistakes available.
+
 ### 2026.12.04.0
 
 - Documented the reusable questionnaire workflow and validation steps.

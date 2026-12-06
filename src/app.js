@@ -17,11 +17,31 @@ const courseTitle = document.querySelector("#course-title");
 const documentTitle = document.querySelector("#document-title");
 const auditLegend = document.querySelector("#audit-legend");
 const themeToggle = document.querySelector("#theme-toggle");
+const mistakesToggle = document.querySelector("#mistakes-toggle");
 
 const progress = new Map();
 let questions = [];
 let currentPage = 0;
 let totalPages = 0;
+let showingMistakes = false;
+let hasMistakes = false;
+let mistakeQuestionIds = new Set();
+let reviewQuestionIds = new Set();
+
+function displayedQuestions() {
+  return showingMistakes
+    ? questions.filter(question => reviewQuestionIds.has(question.id))
+    : questions;
+}
+
+function updateMistakesToggle() {
+  const count = mistakeQuestionIds.size;
+  if (count > 0) hasMistakes = true;
+  mistakesToggle.hidden = !hasMistakes;
+  mistakesToggle.disabled = !showingMistakes && count === 0;
+  mistakesToggle.textContent = showingMistakes ? "Afficher toutes les questions" : `Revoir mes erreurs (${count})`;
+  mistakesToggle.setAttribute("aria-pressed", String(showingMistakes));
+}
 
 function setTheme(theme, save = true) {
   document.documentElement.dataset.theme = theme;
@@ -159,7 +179,7 @@ function createQuestion(question) {
   const actionEnd = element("div", "action-end");
   const goToNext = element("button", "button secondary", "Suivante →");
   goToNext.type = "button";
-  goToNext.disabled = question.id === questions.at(-1)?.id;
+  goToNext.disabled = question.id === displayedQuestions().at(-1)?.id;
   goToNext.setAttribute("aria-label", `Passer à la question suivant la question ${question.id}`);
   goToNext.addEventListener("click", () => scrollToNextQuestion(question.id));
   actionEnd.append(goToNext);
@@ -238,6 +258,9 @@ function createQuestion(question) {
     showResult();
     const matched = [...state.selected].filter(id => correctAnswers.has(id)).length;
     const exact = matched === correctAnswers.size && matched === state.selected.size;
+    if (exact) mistakeQuestionIds.delete(question.id);
+    else mistakeQuestionIds.add(question.id);
+    updateMistakesToggle();
     if (exact) scrollToNextQuestion(question.id);
   });
   showResult();
@@ -245,30 +268,44 @@ function createQuestion(question) {
 }
 
 function scrollToNextQuestion(questionId) {
-  const index = questions.findIndex(question => question.id === questionId);
-  if (index < 0 || index === questions.length - 1) return;
+  const displayed = displayedQuestions();
+  const index = displayed.findIndex(question => question.id === questionId);
+  if (index < 0 || index === displayed.length - 1) return;
 
   const nextIndex = index + 1;
   const nextPage = Math.floor(nextIndex / pageSize);
   if (nextPage !== currentPage) showPage(nextPage);
 
   requestAnimationFrame(() => {
-    document.querySelector(`#question-${questions[nextIndex].id}`)
+    document.querySelector(`#question-${displayed[nextIndex].id}`)
       ?.closest(".question")
       ?.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 }
 
 function showPage(index, moveFocus = false) {
+  const displayed = displayedQuestions();
+  totalPages = Math.max(1, Math.ceil(displayed.length / pageSize));
+  index = Math.min(Math.max(index, 0), totalPages - 1);
+  if (pageSelect.options.length !== totalPages) {
+    pageSelect.replaceChildren();
+    for (let page = 0; page < totalPages; page++) {
+      const option = element("option", "", `${page + 1} / ${totalPages}`);
+      option.value = String(page);
+      pageSelect.append(option);
+    }
+  }
   currentPage = index;
   const start = index * pageSize;
-  const end = Math.min(start + pageSize, questions.length);
-  pageTitle.textContent = `Questions ${start + 1} à ${end} sur ${questions.length}`;
+  const end = Math.min(start + pageSize, displayed.length);
+  pageTitle.textContent = showingMistakes
+    ? `Erreurs ${start + 1} à ${end} sur ${displayed.length}`
+    : `Questions ${start + 1} à ${end} sur ${questions.length}`;
   pageSelect.value = String(index);
   pagePosition.textContent = `Page ${index + 1} sur ${totalPages}`;
   previous.disabled = index === 0;
   next.disabled = index === totalPages - 1;
-  questionsContainer.replaceChildren(...questions.slice(start, end).map(createQuestion));
+  questionsContainer.replaceChildren(...displayed.slice(start, end).map(createQuestion));
   if (moveFocus) pageTitle.focus();
 }
 
@@ -284,6 +321,11 @@ function startQuiz(data) {
   auditLegend.hidden = !questions.some(question => question.audit && isText(question.audit.status));
   totalPages = Math.ceil(questions.length / pageSize);
   progress.clear();
+  showingMistakes = false;
+  hasMistakes = false;
+  mistakeQuestionIds = new Set();
+  reviewQuestionIds = new Set();
+  updateMistakesToggle();
   pageSelect.replaceChildren();
   for (let index = 0; index < totalPages; index++) {
     const option = element("option", "", `${index + 1} / ${totalPages}`);
@@ -339,6 +381,23 @@ themeToggle.addEventListener("click", () => {
 });
 previous.addEventListener("click", () => showPage(currentPage - 1, true));
 next.addEventListener("click", () => showPage(currentPage + 1, true));
+mistakesToggle.addEventListener("click", () => {
+  if (!showingMistakes) {
+    const mistakes = questions.filter(question => mistakeQuestionIds.has(question.id));
+    if (mistakes.length === 0) return;
+    reviewQuestionIds = new Set(mistakes.map(question => question.id));
+    for (const question of mistakes) {
+      progress.set(question.id, { selected: new Set(), validated: false });
+    }
+    showingMistakes = true;
+  } else {
+    showingMistakes = false;
+    reviewQuestionIds = new Set();
+  }
+  updateMistakesToggle();
+  mistakesToggle.setAttribute("aria-pressed", String(showingMistakes));
+  showPage(0, true);
+});
 let savedTheme = "light";
 try {
   savedTheme = localStorage.getItem("gh300-theme") === "dark" ? "dark" : "light";

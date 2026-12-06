@@ -2,7 +2,7 @@ name = "changelog-maintainer"
 description = "Synchronize README release notes with the quiz version."
 model = "gpt-6-luna"
 model_reasoning_effort = "medium"
-developer_instructions = "Read and follow .agents/skills/questionnaire-changelog/SKILL.md."
+developer_instructions = "Read and follow .agents/skills/questionnaire-changelog/SKILL.md. For code changes, synchronize README after the frontend developer has bumped src/index.html and the frontend reviewer has completed review. For changelog-only corrections, use the current HTML version without requiring a bump or review. Never edit src/index.html."
 
 [features]
 apps = false

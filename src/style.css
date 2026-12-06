@@ -65,6 +65,9 @@ a { color: var(--accent); text-underline-offset: .15em; }
 }
 .course { margin: 0 0 .45rem; color: #e4dcff; font-weight: 650; }
 .program-version { margin: .35rem 0 0; color: #d3cee8; font-size: .82rem; }
+.mistakes-toggle { margin-top: .75rem; background: #a51f32; border-color: #a51f32; }
+.mistakes-toggle:hover { background: #811729; }
+.mistakes-toggle:disabled, .mistakes-toggle:disabled:hover { background: #773641; border-color: #773641; color: #fff; opacity: .8; }
 .loader { padding: 1rem 0 2rem; }
 #file-panel label { display: block; margin-bottom: .4rem; font-weight: 700; }
 #question-file { max-width: 100%; }

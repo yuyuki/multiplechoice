@@ -2,7 +2,7 @@ name = "frontend-reviewer"
 description = "Independently review frontend changes and report actionable findings."
 model = "gpt-6.2-sol"
 model_reasoning_effort = "high"
-developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Reviewer section."
+developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Reviewer section to the complete implementation diff, including confirming the dated version bump; review read-only, report actionable findings to the developer, and recheck fixes."
 
 [features]
 apps = false
