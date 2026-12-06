@@ -634,7 +634,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Publishing how the AI system works, its intended use, known limitations, and high-level information about data sources and validation methods, while protecting sensitive or proprietary details.",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Responsible AI transparency and GitHub App-based Copilot Extensions",
+        "note": "The transparency recommendation remains appropriate for an internal AI integration. GitHub retired GitHub App-based Copilot Extensions in favor of MCP servers on November 10, 2025. Specify an MCP-based integration if the scenario describes current Copilot extensibility.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2025-11-10",
+        "sources": [
+          {
+            "label": "GitHub Changelog — Sunset of GitHub App-based Copilot Extensions",
+            "url": "https://blog.github.com/changelog/2025-09-24-deprecate-github-copilot-extensions-github-apps/"
+          },
+          {
+            "label": "GitHub Docs — Application card for GitHub Copilot Chat",
+            "url": "https://docs.github.com/en/copilot/responsible-use/chat"
+          }
+        ]
+      }
     },
     {
       "id": 23,
@@ -859,7 +876,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Store keys in Azure Key Vault or Managed HSMs with controlled access",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Azure Key Vault vaults and Managed HSM pools",
+        "note": "An API key used as a credential can be stored as a secret in an Azure Key Vault vault. Azure Key Vault Managed HSM supports cryptographic keys only, so the second storage option in the marked answer does not apply to a generic API credential.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Microsoft Learn — Azure Key Vault keys and vault types",
+            "url": "https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys"
+          }
+        ]
+      }
     },
     {
       "id": 31,
@@ -887,7 +917,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: GitHub Copilot Pro",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "GitHub Copilot educational eligibility and individual plans",
+        "note": "Verified students use the free GitHub Copilot Student plan. Verified teachers and maintainers of popular open source projects may qualify for free Copilot Pro. The marked answer groups all three under Copilot Pro.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 32,
@@ -943,7 +986,32 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "GitHub Copilot plan governance and GitHub Enterprise Cloud identity",
+        "note": "Copilot Enterprise is the intended enterprise tier, but Copilot audit events are also documented for Business. SAML SSO is an Enterprise Cloud identity control, and eligible enterprises can receive Enterprise-equivalent Copilot capabilities under the Copilot access billing model. Name the Enterprise-specific control or state the comparison scope.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 34,
@@ -1027,7 +1095,32 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "GitHub Copilot plan governance and GitHub Enterprise Cloud identity",
+        "note": "Copilot Enterprise is the intended enterprise tier, but Copilot audit events are also documented for Business. SAML SSO is an Enterprise Cloud identity control, and eligible enterprises can receive Enterprise-equivalent Copilot capabilities under the Copilot access billing model. Name the Enterprise-specific control or state the comparison scope.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 37,
@@ -1055,7 +1148,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: GitHub Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 38,
@@ -1111,7 +1225,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository-aware Copilot on GitHub.com",
+        "note": "Copilot Enterprise is not required for repository context on GitHub.com. GitHub documents repository context and repository-based sessions in the current paid Copilot in the cloud experience, which is available beyond Enterprise, subject to policies.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 40,
@@ -1195,7 +1326,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "SAML SSO and Copilot plan entitlement",
+        "note": "SAML SSO is enforced through the GitHub Enterprise Cloud identity configuration. The Copilot Enterprise subscription does not provide or uniquely unlock SAML SSO for accessing enterprise resources.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 43,
@@ -1223,7 +1371,20 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Pro",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Individual GitHub Copilot plans",
+        "note": "The question does not name a paid-only feature, usage allowance, or model requirement. Copilot Free has no organizational controls and offers both limited chat and inline completions. Pro, Pro+, and Max are individual paid plans with different allowances.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 44,
@@ -1425,7 +1586,20 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Standard 30-day GitHub Enterprise Cloud trial",
+        "note": "GitHub lists Copilot among the features excluded from the standard Enterprise Cloud trial. A separate Copilot trial can be arranged through Sales. The marked Copilot Business entitlement is not part of the standard trial, while the alternative claiming a purchase is always necessary is also too broad.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Setting up a trial of GitHub Enterprise Cloud",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/overview/setting-up-a-trial-of-github-enterprise-cloud"
+          }
+        ]
+      }
     },
     {
       "id": 51,
@@ -1515,7 +1689,32 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "GitHub Copilot plan governance and GitHub Enterprise Cloud identity",
+        "note": "Copilot Enterprise is the intended enterprise tier, but Copilot audit events are also documented for Business. SAML SSO is an Enterprise Cloud identity control, and eligible enterprises can receive Enterprise-equivalent Copilot capabilities under the Copilot access billing model. Name the Enterprise-specific control or state the comparison scope.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 54,
@@ -1543,7 +1742,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot HTTP proxy configuration and enterprise governance",
+        "note": "GitHub documents HTTP proxy and certificate support as Copilot network settings, not as Enterprise-only features. The question needs to identify the specific compliance requirement to justify Enterprise as the sole answer.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Network settings for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/network-settings"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 55,
@@ -1571,7 +1787,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: GitHub Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 56,
@@ -1628,7 +1865,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository context and governance on GitHub.com",
+        "note": "Repository-aware Copilot on GitHub.com is not restricted to Copilot Enterprise, and GitHub also documents Copilot audit events for Business. Specify an actual Enterprise plan distinction instead of using these shared capabilities to identify the plan.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 58,
@@ -1656,7 +1914,32 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "GitHub Copilot plan governance and GitHub Enterprise Cloud identity",
+        "note": "Copilot Enterprise is the intended enterprise tier, but Copilot audit events are also documented for Business. SAML SSO is an Enterprise Cloud identity control, and eligible enterprises can receive Enterprise-equivalent Copilot capabilities under the Copilot access billing model. Name the Enterprise-specific control or state the comparison scope.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 59,
@@ -1753,7 +2036,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks B, C as correct: GitHub Copilot Business; GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot audit logs versus user activity metrics",
+        "note": "Copilot Business and Enterprise both have audit events, but the audit log is not a general who-used-which-feature record. GitHub documents administrative changes and agent activity on GitHub and excludes local client sessions. Usage metrics are separate.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Copilot metrics data properties",
+            "url": "https://docs.github.com/en/copilot/reference/metrics-data"
+          }
+        ]
+      }
     },
     {
       "id": 62,
@@ -1810,7 +2110,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository-aware Copilot on GitHub.com",
+        "note": "Copilot Enterprise is not required for repository context on GitHub.com. GitHub documents repository context and repository-based sessions in the current paid Copilot in the cloud experience, which is available beyond Enterprise, subject to policies.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 64,
@@ -1838,7 +2155,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: In the Copilot cloud service, which relays to the selected AI model according to GitHub’s data pipeline",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot-hosted models and local model options in VS Code",
+        "note": "The marked answer describes the ordinary Copilot-hosted model path. VS Code also documents local model options and third-party model providers for chat, so the question needs to specify a GitHub-hosted Copilot model.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Hosting of models for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
+          },
+          {
+            "label": "Visual Studio Code — AI language models in VS Code",
+            "url": "https://code.visualstudio.com/docs/agent-customization/language-models"
+          }
+        ]
+      }
     },
     {
       "id": 65,
@@ -1866,7 +2200,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: No, private code, prompts, and completions are not used to train Copilot models",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot model training for individual and managed plans",
+        "note": "Since April 24, 2026, eligible individual accounts' interactions can be used to train models unless they opt out. This can include private-repository snippets actively shared as context. Private repository contents at rest and Business or Enterprise interaction data are excluded from this policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-04-24",
+        "sources": [
+          {
+            "label": "GitHub Blog — Copilot interaction data usage policy",
+            "url": "https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies as an individual subscriber",
+            "url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+          }
+        ]
+      }
     },
     {
       "id": 66,
@@ -2006,7 +2357,25 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: None, Copilot plans are separate add-ons",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot billing and paid GitHub Enterprise Cloud licensing",
+        "note": "Copilot Enterprise remains a separate paid plan. Eligible Enterprise Cloud customers can also choose Copilot access with Enterprise-equivalent features and no additional seat charge for licensed users. Admins must assign seats and pay for metered usage from the first use.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-10-28",
+        "dateNote": "October 28, 2026 is the first availability date for eligible customers working with a GitHub or Microsoft account team. Rollout is gradual.",
+        "sources": [
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 71,
@@ -2203,7 +2572,21 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: GitHub Enterprise Server (GHES)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot app with GitHub Enterprise Server",
+        "note": "The Copilot app supports GitHub Enterprise Server repositories, issues, and pull requests from app version 1.2.0. GitHub.com sign-in is still required, and Copilot cloud sessions are unavailable for GitHub Enterprise Server.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-11-13",
+        "dateNote": "This is the general availability date. An opt-in preview preceded it.",
+        "sources": [
+          {
+            "label": "GitHub Changelog — GitHub Enterprise Server support in the Copilot app",
+            "url": "https://blog.github.com/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/"
+          }
+        ]
+      }
     },
     {
       "id": 78,
@@ -2315,7 +2698,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Yes, via Copilot in the CLI for drafting/explaining commands",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "GitHub CLI extension and standalone GitHub Copilot CLI",
+        "note": "The old gh-copilot extension stopped working on October 25, 2025. The standalone GitHub Copilot CLI can still explain and suggest shell commands and can also make code changes and run tools. The wording should identify the current CLI.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2025-10-25",
+        "sources": [
+          {
+            "label": "GitHub Changelog — Retirement of the gh-copilot extension",
+            "url": "https://github.blog/changelog/2025-09-25-upcoming-deprecation-of-gh-copilot-cli-extension/"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot CLI",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+          }
+        ]
+      }
     },
     {
       "id": 82,
@@ -2343,7 +2743,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Content exclusion limits what Copilot can use as input context; .gitignore controls what Git tracks",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Git ignore rules and Copilot content exclusion",
+        "note": "The two controls have different purposes. A .gitignore file specifies intentionally untracked files that Git should ignore. Adding an already tracked file to .gitignore does not stop Git tracking it.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Git Documentation — gitignore",
+            "url": "https://git-scm.com/docs/gitignore"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 83,
@@ -2455,7 +2872,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Enterprise-only: use curated docs as chat context on GitHub.com/VS Code",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "obsolete",
+        "scope": "Copilot knowledge bases",
+        "note": "GitHub retired Copilot knowledge bases on November 1, 2025 and replaced them with Copilot Spaces. None of the offered descriptions reflects the current feature.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2025-11-01",
+        "sources": [
+          {
+            "label": "GitHub Changelog — Sunset of Copilot knowledge bases",
+            "url": "https://github.blog/changelog/2025-08-20-sunset-notice-copilot-knowledge-bases/"
+          },
+          {
+            "label": "GitHub Docs — Creating GitHub Copilot Spaces",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces"
+          }
+        ]
+      }
     },
     {
       "id": 87,
@@ -2539,7 +2973,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: It’s an Enterprise capability that lets chat reference repository files/docs on GitHub.com",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository-aware Copilot on GitHub.com",
+        "note": "Copilot Enterprise is not required for repository context on GitHub.com. GitHub documents repository context and repository-based sessions in the current paid Copilot in the cloud experience, which is available beyond Enterprise, subject to policies.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 90,
@@ -2679,7 +3130,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Edit = user-driven targeted edits; Agent = autonomous multi-step changes (can open a PR)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot Edit mode in Visual Studio Code and local versus cloud agents",
+        "note": "VS Code 1.126 removed the normal way to access the deprecated Edit mode. Users whose agent mode is disabled by policy still see the legacy mode. Multi-step editing can be done by an IDE agent, while assigning work for a GitHub pull request is a separate cloud-agent workflow.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 95,
@@ -2735,7 +3207,20 @@
         "A"
       ],
       "explanation": "The source answer sheet marks A as correct: Copilot Free is for personal use; Pro is paid but may be free for verified students/teachers/maintainers",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "GitHub Copilot educational eligibility and individual plans",
+        "note": "Verified students use the free GitHub Copilot Student plan. Verified teachers and maintainers of popular open source projects may qualify for free Copilot Pro. The marked answer groups all three under Copilot Pro.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 97,
@@ -2763,7 +3248,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Org owners purchase/assign Business; Enterprise owners manage Enterprise subscriptions and seat assignment",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot Business and Enterprise seat administration",
+        "note": "The split between organization owners for Business and enterprise owners for Enterprise is incomplete. Enterprise owners can assign Business seats directly, and organization owners can grant their members access when either Business or Enterprise has been enabled for their organization.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — GitHub Copilot seat assignment",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/copilot-billing/seat-assignment"
+          },
+          {
+            "label": "GitHub Docs — Granting access to GitHub Copilot for members of your organization",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-organization/manage-access/grant-access"
+          }
+        ]
+      }
     },
     {
       "id": 98,
@@ -2791,7 +3293,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Free / Pro (individual), Pro+ (individual), Business (org), Enterprise (org)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "GitHub Copilot plan taxonomy",
+        "note": "The listed plans still exist, but the current taxonomy also includes Copilot Student, Copilot Max, and Copilot access for eligible enterprises. Copilot access is a separate billing model without included AI credits.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 99,
@@ -3267,7 +3786,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Prevent specified repos/paths/file types/patterns from being used as input context",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Content exclusion scope and access exceptions",
+        "note": "This is the purpose of content exclusion on supported surfaces. The categorical wording overstates coverage because GitHub documents indirect IDE and agent access, third-party tools, symlinks, remote filesystems, and surface-specific support limitations.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 116,
@@ -3771,7 +4303,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot HTTP proxy configuration and enterprise governance",
+        "note": "GitHub documents HTTP proxy and certificate support as Copilot network settings, not as Enterprise-only features. The question needs to identify the specific compliance requirement to justify Enterprise as the sole answer.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Network settings for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/network-settings"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 134,
@@ -3799,7 +4348,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 135,
@@ -3827,7 +4397,32 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "GitHub Copilot plan governance and GitHub Enterprise Cloud identity",
+        "note": "Copilot Enterprise is an intended enterprise tier, but Copilot audit logs are also documented for Business. The current plans matrix also lists audit logs for Pro+ and Max, without implying the same administrative scope. The question needs to identify a specific compliance control to distinguish Enterprise.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 136,
@@ -3855,7 +4450,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Edit = user-scoped diffs; Agent = autonomous, multi-step execution that may culminate in a PR",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot Edit mode in Visual Studio Code and local versus cloud agents",
+        "note": "VS Code 1.126 removed the normal way to access the deprecated Edit mode. Users whose agent mode is disabled by policy still see the legacy mode. Multi-step editing can be done by an IDE agent, while assigning work for a GitHub pull request is a separate cloud-agent workflow.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 137,
@@ -3883,7 +4499,25 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: 150 characters",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Public code matching threshold for inline suggestions",
+        "note": "GitHub's documentation describes comparing the suggestion and approximately 150 characters of surrounding code. The general availability announcement describes a 150-character length for code reference notifications. Those statements do not establish an exact universal 150-character minimum for blocking.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "dateNote": "The sources describe different aspects of matching and do not establish when a universal blocking minimum applied.",
+        "sources": [
+          {
+            "label": "GitHub Docs — GitHub Copilot in IDEs",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides"
+          },
+          {
+            "label": "GitHub Blog — Code referencing generally available",
+            "url": "https://github.blog/news-insights/product-news/code-referencing-now-generally-available-in-github-copilot-and-with-microsoft-azure-ai/"
+          }
+        ]
+      }
     },
     {
       "id": 138,
@@ -3911,7 +4545,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Audit logs and SAML SSO on Copilot Business",
+        "note": "Business is the appropriate tier for the stated license and reporting needs, but the parenthetical incorrectly uses audit logs as an Enterprise-only integration. GitHub documents Copilot audit logs for Business and Enterprise. SAML SSO is an Enterprise Cloud identity control.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Reviewing audit logs for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/review-audit-logs"
+          },
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 139,
@@ -3967,7 +4622,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 141,
@@ -4079,7 +4755,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: It prevents excluded repos/paths/types/patterns from being used as input context",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Content exclusion scope and access exceptions",
+        "note": "This is the purpose of content exclusion on supported surfaces. The categorical wording overstates coverage because GitHub documents indirect IDE and agent access, third-party tools, symlinks, remote filesystems, and surface-specific support limitations.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 145,
@@ -4135,7 +4824,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: It is blocked by duplication-detection filters",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Matching-public-code settings for Copilot suggestions",
+        "note": "A public-code match does not imply a block. Supported clients block matches under the Block policy and can show matching suggestions with references when allowed. Clients that lack Block mode may also display references.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Finding public code that matches GitHub Copilot suggestions",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code?tool=webui"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot in IDEs",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides"
+          }
+        ]
+      }
     },
     {
       "id": 147,
@@ -4163,7 +4869,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository-aware Copilot on GitHub.com",
+        "note": "Copilot Enterprise is not required for repository context on GitHub.com. GitHub documents repository context and repository-based sessions in the current paid Copilot in the cloud experience, which is available beyond Enterprise, subject to policies.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 148,
@@ -4191,7 +4914,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Enterprise-only curated sources for chat grounding (GitHub.com/VS Code)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "obsolete",
+        "scope": "Copilot knowledge bases",
+        "note": "GitHub retired Copilot knowledge bases on November 1, 2025 and replaced them with Copilot Spaces. None of the offered descriptions reflects the current feature.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2025-11-01",
+        "sources": [
+          {
+            "label": "GitHub Changelog — Sunset of Copilot knowledge bases",
+            "url": "https://github.blog/changelog/2025-08-20-sunset-notice-copilot-knowledge-bases/"
+          },
+          {
+            "label": "GitHub Docs — Creating GitHub Copilot Spaces",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces"
+          }
+        ]
+      }
     },
     {
       "id": 149,
@@ -4219,7 +4959,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Org owners (Business); Enterprise owners (Enterprise)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot Business and Enterprise seat administration",
+        "note": "The split between organization owners for Business and enterprise owners for Enterprise is incomplete. Enterprise owners can assign Business seats directly, and organization owners can grant their members access when either Business or Enterprise has been enabled for their organization.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — GitHub Copilot seat assignment",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/copilot-billing/seat-assignment"
+          },
+          {
+            "label": "GitHub Docs — Granting access to GitHub Copilot for members of your organization",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-organization/manage-access/grant-access"
+          }
+        ]
+      }
     },
     {
       "id": 150,
@@ -4247,7 +5004,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot coding agent (Agent mode)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 151,
@@ -4303,7 +5077,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Uses duplication-detection filters to block long exact matches",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Matching-public-code settings for Copilot suggestions",
+        "note": "A public-code match does not imply a block. Supported clients block matches under the Block policy and can show matching suggestions with references when allowed. Clients that lack Block mode may also display references.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Finding public code that matches GitHub Copilot suggestions",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code?tool=webui"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot in IDEs",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides"
+          }
+        ]
+      }
     },
     {
       "id": 153,
@@ -4359,7 +5150,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot proxy support in IDEs",
+        "note": "GitHub documents support for HTTP proxies and custom certificates as client network settings. Enterprise is not required for those network settings, so the question has no unique Enterprise answer.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Network settings for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/network-settings"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 155,
@@ -4442,7 +5250,21 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: No, Copilot requires the cloud service; GHES is not supported",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot app with GitHub Enterprise Server",
+        "note": "The Copilot app supports GitHub Enterprise Server repositories, issues, and pull requests from app version 1.2.0. GitHub.com sign-in is still required, and Copilot cloud sessions are unavailable for GitHub Enterprise Server.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-11-13",
+        "dateNote": "This is the general availability date. An opt-in preview preceded it.",
+        "sources": [
+          {
+            "label": "GitHub Changelog — GitHub Enterprise Server support in the Copilot app",
+            "url": "https://blog.github.com/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/"
+          }
+        ]
+      }
     },
     {
       "id": 157,
@@ -4470,7 +5292,24 @@
         "A"
       ],
       "explanation": "The source answer sheet marks A as correct: Draft and explain shell and Git commands and their flags",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "GitHub CLI extension and standalone GitHub Copilot CLI",
+        "note": "The old gh-copilot extension stopped working on October 25, 2025. The standalone GitHub Copilot CLI can still explain and suggest shell commands and can also make code changes and run tools. The wording should identify the current CLI.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2025-10-25",
+        "sources": [
+          {
+            "label": "GitHub Changelog — Retirement of the gh-copilot extension",
+            "url": "https://github.blog/changelog/2025-09-25-upcoming-deprecation-of-gh-copilot-cli-extension/"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot CLI",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+          }
+        ]
+      }
     },
     {
       "id": 158,
@@ -4526,7 +5365,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Yes, content exclusion defines the input context boundary for Copilot across supported surfaces",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot content exclusion surface coverage",
+        "note": "Content exclusion does not apply on every Copilot surface. The current matrix lists no content-exclusion support for Xcode or Eclipse chat and agent sessions, and no support for Azure Data Studio inline suggestions. Other coverage and indirect-access restrictions also apply.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 160,
@@ -4610,7 +5462,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 163,
@@ -4638,7 +5511,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot Individual (Pro/Pro+)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Individual GitHub Copilot plans",
+        "note": "The question does not name a paid-only feature, usage allowance, or model requirement. Copilot Free has no organizational controls and offers both limited chat and inline completions. Pro, Pro+, and Max are individual paid plans with different allowances.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 164,
@@ -4658,7 +5544,25 @@
         "A"
       ],
       "explanation": "The source answer sheet marks A as correct: No, Copilot Enterprise is a separate paid subscription available to GHEC orgs",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot billing and paid GitHub Enterprise Cloud licensing",
+        "note": "Copilot Enterprise remains a separate paid plan. Eligible Enterprise Cloud customers can also choose Copilot access with Enterprise-equivalent features and no additional seat charge for licensed users. Admins must assign seats and pay for metered usage from the first use.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-10-28",
+        "dateNote": "October 28, 2026 is the first availability date for eligible customers working with a GitHub or Microsoft account team. Rollout is gradual.",
+        "sources": [
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 165,
@@ -4714,7 +5618,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "SAML SSO and Copilot plan entitlement",
+        "note": "SAML SSO is enforced through the GitHub Enterprise Cloud identity configuration. The Copilot Enterprise subscription does not provide or uniquely unlock SAML SSO for accessing enterprise resources.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 167,
@@ -4742,7 +5663,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 168,
@@ -4770,7 +5712,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot Enterprise plan and GitHub Premium Support",
+        "note": "GitHub Premium Support is a separate paid offering for GitHub Enterprise customers. The Copilot Enterprise subscription does not itself include Premium Support response commitments.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — About GitHub Premium Support",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/support/learning-about-github-support/about-github-premium-support"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 169,
@@ -4826,7 +5785,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot Individual (Pro/Pro+)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Individual GitHub Copilot plans",
+        "note": "The question does not name a paid-only feature, usage allowance, or model requirement. Copilot Free has no organizational controls and offers both limited chat and inline completions. Pro, Pro+, and Max are individual paid plans with different allowances.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 171,
@@ -4854,7 +5826,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Business",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Business and Enterprise organization administration",
+        "note": "Business is sufficient for the stated organization-level controls, and Enterprise also provides the controls described. The question needs a minimum-plan or Business-specific constraint to make the marked choice unique.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 172,
@@ -4882,7 +5875,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "SAML SSO and Copilot plan entitlement",
+        "note": "SAML SSO is enforced through the GitHub Enterprise Cloud identity configuration. The Copilot Enterprise subscription does not provide or uniquely unlock SAML SSO for accessing enterprise resources.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configuring SAML single sign-on for your enterprise",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
+          },
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          }
+        ]
+      }
     },
     {
       "id": 173,
@@ -5302,7 +6312,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Running test frameworks automatically and reporting pass/fail status",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "GitHub Copilot agents and running a test framework",
+        "note": "Copilot in agent mode can invoke terminal commands to run a test framework and report tool results, subject to permissions. The marked choice would only be a limitation for a narrower surface such as inline suggestions.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          },
+          {
+            "label": "GitHub Docs — Configure the development environment",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment"
+          }
+        ]
+      }
     },
     {
       "id": 188,
@@ -5498,7 +6525,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: No, GitHub states that Copilot does not use your private code to train its models",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot model training for individual and managed plans",
+        "note": "Since April 24, 2026, eligible individual accounts' interactions can be used to train models unless they opt out. This can include private-repository snippets actively shared as context. Private repository contents at rest and Business or Enterprise interaction data are excluded from this policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-04-24",
+        "sources": [
+          {
+            "label": "GitHub Blog — Copilot interaction data usage policy",
+            "url": "https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies as an individual subscriber",
+            "url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+          }
+        ]
+      }
     },
     {
       "id": 195,
@@ -5722,7 +6766,24 @@
         "A"
       ],
       "explanation": "The source answer sheet marks A as correct: Review the license and either attribute properly or replace the code with an original implementation",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Public code matches and source license terms",
+        "note": "Reviewing the license and using an original implementation are appropriate responses. If reusing the matching code, follow all applicable license conditions. Attribution alone may not meet the obligations for a particular license.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Application card for GitHub Copilot Chat",
+            "url": "https://docs.github.com/en/copilot/responsible-use/chat"
+          },
+          {
+            "label": "GitHub Docs — Finding public code that matches GitHub Copilot suggestions",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code?tool=webui"
+          }
+        ]
+      }
     },
     {
       "id": 203,
@@ -5918,7 +6979,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot Spaces package curated context, but still respect organization and enterprise policies like content exclusion and code referencing",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Copilot Spaces and managed content and output policies",
+        "note": "GitHub documents content exclusion for supported Copilot cloud sessions and references for matching public code. The Spaces documentation does not establish that either policy applies uniformly to every Space client or directly attached source. State which Space workflow and policy behavior the question intends.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Creating GitHub Copilot Spaces",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces"
+          },
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          },
+          {
+            "label": "GitHub Docs — Finding public code that matches GitHub Copilot suggestions",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code?tool=webui"
+          }
+        ]
+      }
     },
     {
       "id": 210,
@@ -5974,7 +7056,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Agent Mode can autonomously perform multi-step tasks (edit files, run commands, open PRs) based on a high-level goal",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Local IDE agent mode and Copilot cloud agent pull request workflows",
+        "note": "Agent mode in an IDE can change files and run tools. GitHub's documented workflow for delegating work in a separate environment and producing a pull request is Copilot cloud agent. Name the intended surface because GitHub uses these terms for different workflows and IDE tool access can vary.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 212,
@@ -6086,7 +7189,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Review the PR like any other: inspect diffs, run tests, ensure it meets security/compliance and coding standards",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Local IDE agent mode and Copilot cloud agent pull request workflows",
+        "note": "Agent mode in an IDE can change files and run tools. GitHub's documented workflow for delegating work in a separate environment and producing a pull request is Copilot cloud agent. Name the intended surface because GitHub uses these terms for different workflows and IDE tool access can vary.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 216,
@@ -6198,7 +7322,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Access to the coding agent is controlled by organization and enterprise policies, which can enable or disable the agent for specific repositories and users",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Managed access to Copilot cloud agent and repository eligibility",
+        "note": "Organization and enterprise policies govern Copilot feature and repository availability. Assigning a Copilot seat and granting repository write access determine which individual can start work, subject to those policies. Separate those controls from the repository allowlist.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies and features in your organization",
+            "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot seat assignment",
+            "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/copilot-billing/seat-assignment"
+          }
+        ]
+      }
     },
     {
       "id": 220,
@@ -6226,7 +7371,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Edit mode applies scoped changes you review in your editor; coding agent autonomously executes multi-step tasks and raises a PR",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Deprecated Copilot Edit mode in Visual Studio Code",
+        "note": "VS Code 1.126 removed the normal way to access the legacy Edit mode. It remains visible when agent mode is disabled by policy. For a current general question about focused diffs, specify the client and use a scoped agent workflow or a custom agent with an appropriate tool set.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 221,
@@ -6254,7 +7416,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Agent mode can autonomously perform multi-step tasks (edit multiple files, run tools/commands) and can open a pull request for review",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Local IDE agent mode and Copilot cloud agent pull request workflows",
+        "note": "Agent mode in an IDE can change files and run tools. GitHub's documented workflow for delegating work in a separate environment and producing a pull request is Copilot cloud agent. Name the intended surface because GitHub uses these terms for different workflows and IDE tool access can vary.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 222,
@@ -6282,7 +7465,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: It acts with the same repository permissions as the signed-in user who invokes it",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot cloud agent repository permissions",
+        "note": "The agent does not inherit the invoking user's full repository permissions. GitHub limits the agent's credentials and write access to one branch and applies repository protection and review rules. The person invoking it needs write access, but that is distinct from the agent's authority.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Risks and mitigations for Copilot cloud agent",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 223,
@@ -6422,7 +7622,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: It can autonomously perform multi-step tasks across files and tools, and then propose changes or open a PR for review",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 228,
@@ -6562,7 +7779,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: It initializes a cloud dev environment (GitHub Actions–powered), makes changes in a branch, and drafts a pull request for review",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot cloud agent sessions started by issue assignment on GitHub.com",
+        "note": "The GitHub Actions environment and separate branch are correct. For a GitHub issue assigned to Copilot, the draft pull request opens immediately, before the agent finishes editing or testing. Other cloud entry points can work without creating a pull request.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 233,
@@ -6676,7 +7910,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Updating a UI component library across the repo to use a new button component, running tests in the agent’s environment, and opening a PR with changes",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 237,
@@ -6704,7 +7955,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: It initializes a cloud dev environment (GitHub Actions–powered), makes changes in a branch, and drafts a pull request for review",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot cloud agent sessions started by issue assignment on GitHub.com",
+        "note": "The GitHub Actions environment and separate branch are correct. For a GitHub issue assigned to Copilot, the draft pull request opens immediately, before the agent finishes editing or testing. Other cloud entry points can work without creating a pull request.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 238,
@@ -6762,7 +8030,20 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: By adding a `copilot-setup-steps.yaml` file that declares setup steps (tools, commands, environment) for the agent’s cloud environment",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "GitHub Actions workflow for Copilot cloud agent setup",
+        "note": "GitHub documents the exact workflow path as .github/workflows/copilot-setup-steps.yml on the default branch. The marked answer gives a differently named .yaml file and omits the workflow directory.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configure the development environment",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment"
+          }
+        ]
+      }
     },
     {
       "id": 240,
@@ -6818,7 +8099,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Updating a shared UI component library across the repo to use a new button component, running tests in the agent’s environment, and opening a PR with changes",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 242,
@@ -6874,7 +8172,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Coding agent is available with Copilot Pro, Copilot Pro+, Copilot Business, and Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot cloud agent plan eligibility",
+        "note": "The listed plans are eligible, but the official plan matrix also includes Copilot Student, Copilot Max, and Copilot access for eligible enterprises. Copilot Free retains legacy Chat on GitHub.com and Mobile and does not include the current cloud experience. Managed access remains subject to policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 244,
@@ -6958,7 +8277,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Use Copilot Edits in Edit mode on the two affected files",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Deprecated Copilot Edit mode in Visual Studio Code",
+        "note": "VS Code 1.126 removed the normal way to access the legacy Edit mode. It remains visible when agent mode is disabled by policy. For a current general question about focused diffs, specify the client and use a scoped agent workflow or a custom agent with an appropriate tool set.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 247,
@@ -6986,7 +8322,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: It initializes a cloud dev environment (GitHub Actions–powered), makes changes in a branch, and drafts a pull request for review",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot cloud agent sessions started by issue assignment on GitHub.com",
+        "note": "The GitHub Actions environment and separate branch are correct. For a GitHub issue assigned to Copilot, the draft pull request opens immediately, before the agent finishes editing or testing. Other cloud entry points can work without creating a pull request.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 248,
@@ -7044,7 +8397,20 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: By adding a `copilot-setup-steps.yaml` file that declares setup steps (tools, commands, environment) for the agent’s cloud environment",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "GitHub Actions workflow for Copilot cloud agent setup",
+        "note": "GitHub documents the exact workflow path as .github/workflows/copilot-setup-steps.yml on the default branch. The marked answer gives a differently named .yaml file and omits the workflow directory.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configure the development environment",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment"
+          }
+        ]
+      }
     },
     {
       "id": 250,
@@ -7156,7 +8522,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Coding agent is available with Copilot Pro, Copilot Pro+, Copilot Business, and Copilot Enterprise",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot cloud agent plan eligibility",
+        "note": "The listed plans are eligible, but the official plan matrix also includes Copilot Student, Copilot Max, and Copilot access for eligible enterprises. Copilot Free retains legacy Chat on GitHub.com and Mobile and does not include the current cloud experience. Managed access remains subject to policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Plans for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/get-started/plans"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — What's changing with GitHub Enterprise and Copilot billing",
+            "url": "https://docs.github.com/en/copilot/get-started/whats-changing-with-github-enterprise-and-copilot"
+          }
+        ]
+      }
     },
     {
       "id": 254,
@@ -7240,7 +8627,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Use Copilot Edits in Edit mode on just the two relevant files, then review and apply the proposed diff",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Deprecated Copilot Edit mode in Visual Studio Code",
+        "note": "The imported question ends before the two-file scenario and review requirement described in the source. In addition, VS Code 1.126 removed the normal way to access the deprecated Edit mode. The legacy mode remains visible when agent mode is disabled by policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          },
+          {
+            "label": "Imported question source — Practice Test 03 question 256",
+            "url": "https://github.com/ElmentorProgram/gh-300/blob/main/source/docs/practice/raw/03-practice-test.raw.md#L568"
+          }
+        ]
+      }
     },
     {
       "id": 257,
@@ -7268,7 +8676,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Copilot coding agent (Agent mode) acting from the issue",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 258,
@@ -7380,7 +8805,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: In the Copilot cloud service, which relays requests to the selected AI model per GitHub’s data pipeline",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot-hosted models and local model options in VS Code",
+        "note": "The marked answer describes the ordinary Copilot-hosted model path. VS Code also documents local model options and third-party model providers for chat, so the question needs to specify a GitHub-hosted Copilot model.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Hosting of models for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
+          },
+          {
+            "label": "Visual Studio Code — AI language models in VS Code",
+            "url": "https://code.visualstudio.com/docs/agent-customization/language-models"
+          }
+        ]
+      }
     },
     {
       "id": 262,
@@ -7408,7 +8850,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: No, private code is not used to train Copilot models",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Copilot model training for individual and managed plans",
+        "note": "Since April 24, 2026, eligible individual accounts' interactions can be used to train models unless they opt out. This can include private-repository snippets actively shared as context. Private repository contents at rest and Business or Enterprise interaction data are excluded from this policy.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-04-24",
+        "sources": [
+          {
+            "label": "GitHub Blog — Copilot interaction data usage policy",
+            "url": "https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
+          },
+          {
+            "label": "GitHub Docs — Managing Copilot policies as an individual subscriber",
+            "url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+          }
+        ]
+      }
     },
     {
       "id": 263,
@@ -7436,7 +8895,20 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Prevents specified repositories/paths/file types/patterns from being used as input context",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Content exclusion scope and access exceptions",
+        "note": "This is the purpose of content exclusion on supported surfaces. The categorical wording overstates coverage because GitHub documents indirect IDE and agent access, third-party tools, symlinks, remote filesystems, and surface-specific support limitations.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          }
+        ]
+      }
     },
     {
       "id": 264,
@@ -7464,7 +8936,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Uses duplication-detection filters to block long exact matches (≈150+ characters)",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Matching-public-code settings for Copilot suggestions",
+        "note": "A public-code match does not imply a block. Supported clients block matches under the Block policy and can show matching suggestions with references when allowed. Clients that lack Block mode may also display references.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Finding public code that matches GitHub Copilot suggestions",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code?tool=webui"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot in IDEs",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides"
+          }
+        ]
+      }
     },
     {
       "id": 265,
@@ -7520,7 +9009,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Yes, exclusion defines the input context boundary for Copilot regardless of surface",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Content exclusion across IDEs, CLI, GitHub.com, and GitHub Mobile",
+        "note": "GitHub lists support in Copilot CLI and the Copilot cloud experience on GitHub.com and Mobile, but IDE coverage differs by client and feature. The assertion that exclusion defines a uniform boundary regardless of surface also ignores indirect access and third-party tool limitations.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Content exclusion for GitHub Copilot",
+            "url": "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 267,
@@ -7576,7 +9082,21 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: No, Copilot requires the cloud service; GHES is not supported",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Copilot app with GitHub Enterprise Server",
+        "note": "The Copilot app supports GitHub Enterprise Server repositories, issues, and pull requests from app version 1.2.0. GitHub.com sign-in is still required, and Copilot cloud sessions are unavailable for GitHub Enterprise Server.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-11-13",
+        "dateNote": "This is the general availability date. An opt-in preview preceded it.",
+        "sources": [
+          {
+            "label": "GitHub Changelog — GitHub Enterprise Server support in the Copilot app",
+            "url": "https://blog.github.com/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/"
+          }
+        ]
+      }
     },
     {
       "id": 269,
@@ -7604,7 +9124,24 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: It’s an Enterprise capability that lets chat reference repository files/docs on GitHub.com",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "incorrect",
+        "scope": "Repository-aware Copilot on GitHub.com",
+        "note": "Copilot Enterprise is not required for repository context on GitHub.com. GitHub documents repository context and repository-based sessions in the current paid Copilot in the cloud experience, which is available beyond Enterprise, subject to policies.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "GitHub Docs — GitHub Copilot on GitHub.com and GitHub Mobile",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 270,
@@ -7772,7 +9309,24 @@
         "D"
       ],
       "explanation": "The source answer sheet marks D as correct: Run your test framework automatically in CI",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "doubtful",
+        "scope": "Regular continuous integration versus agent-initiated test runs",
+        "note": "Repository CI normally runs the test jobs you configure. Copilot cloud agent can also invoke test commands in an Actions-based environment, and Copilot automations can be scheduled. The question needs to distinguish an ordinary CI pipeline from a Copilot agent session.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — Configure the development environment",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment"
+          },
+          {
+            "label": "GitHub Docs — Copilot automations",
+            "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations"
+          }
+        ]
+      }
     },
     {
       "id": 276,
@@ -7996,7 +9550,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: When you want targeted, reviewable diffs on a small, well-scoped change",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Deprecated Copilot Edit mode in Visual Studio Code",
+        "note": "VS Code 1.126 removed the normal way to access the legacy Edit mode. It remains visible when agent mode is disabled by policy. For a current general question about focused diffs, specify the client and use a scoped agent workflow or a custom agent with an appropriate tool set.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": "2026-06-24",
+        "sources": [
+          {
+            "label": "Visual Studio Code 1.126 — Edit mode deprecation",
+            "url": "https://code.visualstudio.com/updates/v1_126/#edit-mode"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 284,
@@ -8024,7 +9595,28 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: Run multi-step workflows (e.g., edit across files, run commands) and open a pull request",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Local IDE agent mode and Copilot cloud agent pull request workflows",
+        "note": "Agent mode in an IDE can change files and run tools. GitHub's documented workflow for delegating work in a separate environment and producing a pull request is Copilot cloud agent. Name the intended surface because GitHub uses these terms for different workflows and IDE tool access can vary.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 285,
@@ -8052,7 +9644,28 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Chat: draft tests/config; Agent: run commands, iterate, open PR",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Local IDE agent mode and Copilot cloud agent pull request workflows",
+        "note": "Agent mode in an IDE can change files and run tools. GitHub's documented workflow for delegating work in a separate environment and producing a pull request is Copilot cloud agent. Name the intended surface because GitHub uses these terms for different workflows and IDE tool access can vary.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          },
+          {
+            "label": "Visual Studio Code — Use tools with agents",
+            "url": "https://code.visualstudio.com/docs/agents/run/tools"
+          }
+        ]
+      }
     },
     {
       "id": 286,
@@ -8248,7 +9861,20 @@
         "C"
       ],
       "explanation": "The source answer sheet marks C as correct: A CODEOWNERS file to require reviews from designated owners for matching paths",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "CODEOWNERS and required pull request approval",
+        "note": "A CODEOWNERS file identifies the owners and automatically requests their reviews. To make one of those reviews a merge requirement, enable required code-owner approval in branch protection or an applicable ruleset.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "GitHub Docs — About code owners",
+            "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners"
+          }
+        ]
+      }
     },
     {
       "id": 293,
@@ -8276,7 +9902,24 @@
         "B"
       ],
       "explanation": "The source answer sheet marks B as correct: Copilot coding agent (Agent mode) orchestrating edits + commands + PR creation",
-      "references": []
+      "references": [],
+      "audit": {
+        "status": "outdated",
+        "scope": "Terminology for Copilot cloud agent and IDE agent mode",
+        "note": "The selected workflow is Copilot cloud agent. The phrase 'Agent mode' refers to a distinct IDE workflow in GitHub and VS Code documentation. The scenario and its main answer remain useful after clarifying the product name.",
+        "reviewedOn": "2026-12-06",
+        "effectiveDate": null,
+        "sources": [
+          {
+            "label": "Visual Studio Code — Agent sessions and where agents run",
+            "url": "https://code.visualstudio.com/learn/foundations/agent-sessions-and-where-agents-run"
+          },
+          {
+            "label": "GitHub Docs — Using Copilot in the cloud on GitHub",
+            "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-github"
+          }
+        ]
+      }
     },
     {
       "id": 294,
