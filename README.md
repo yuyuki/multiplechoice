@@ -29,6 +29,10 @@ Both use the [shared skills](.agents/skills/) and [project instructions](AGENTS.
 
 ## Changelog
 
+### 2026.12.06.2
+
+- Added the app favicon.
+
 ### 2026.12.06.1
 
 - Added an incorrect-answer review mode that resets answers for retry and keeps unresolved mistakes available.
