@@ -5,7 +5,7 @@ description: Verify every assigned GH-300 question against current official sour
 
 # Audit answers
 
-Read the [JSON instructions](../../../.github/instructions/json.instructions.md) and [schema](../../../src/questionnaires.schema.jsonc). Enumerate the requested question IDs. For each, compare the marked answer, plausible alternatives, and explanation against current GitHub Docs, GitHub Changelog, Microsoft Learn, or official release notes. Check dates and scope such as plan, IDE, product surface, or preview status. Reuse opened sources for related questions and track coverage by ID.
+Read the [JSON instructions](../../../.github/instructions/json.instructions.md) and [schema](../../../src/questionnaires.schema.jsonc). Enumerate the requested question IDs. After an import, every imported question is in scope. For each, compare the marked answer, plausible alternatives, and explanation against current official product documentation or official release notes (for GitHub Copilot, use GitHub Docs, GitHub Changelog, Microsoft Learn, or official release notes). Check dates and scope such as plan, IDE, product surface, or preview status. The imported answer sheet is not an authoritative product source. Reuse opened sources for related questions and track coverage by ID.
 
 Update only `questions[].audit` for newly supported or revised findings:
 

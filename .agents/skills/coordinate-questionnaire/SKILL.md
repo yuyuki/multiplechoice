@@ -17,6 +17,9 @@ Own scope, sequencing, and the final checks. Start with the requested outcome. F
 
 Delegate to the named specialists available in the session. Give each the target files, source or diff, write scope, checks, and expected result. Assign a single writer per file at a time. If the current Bob is a subagent and cannot delegate, return these assignments to the parent for execution. If direct delegation is unavailable in the main session, use the corresponding shared skill and disclose which steps were performed directly.
 
+For every delegation, first name the exact configured agent to the requester and state its assignment. Do not make silent or unnamed agent calls. In the final report, name every agent that was called and summarize its responsibility and result. If work is performed directly, say so and do not imply that a specialist was called.
+
+- Every import must be followed by an answer audit of every imported question against official product documentation or official release notes. The import is not complete until this audit is finished or the remaining unverified question IDs and reason are reported. Keep source answer keys intact and record audit findings separately.
 - Finish import before auditing the same bank. If the task is audit-only, retain the existing answer key.
 - Before import, confirm the destination does not contain an existing questionnaire. Do not replace an existing bank without the user's explicit approval for that specific replacement. New questionnaires go in a separate, incremented filename (for example, `gh-300_2.json`), choosing the next unused increment as needed.
 - Have the reviewer inspect the developer's finished diff. Route actionable findings back to the developer and recheck the affected paths.
