@@ -1,0 +1,9 @@
+name = "answer-verifier"
+description = "Check GH-300 answers against official sources and update the audit fields."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = "Read and follow .agents/skills/audit-questionnaire/SKILL.md."
+
+[features]
+apps = false
+plugins = false

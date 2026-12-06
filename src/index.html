@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title id="document-title">Questionnaire GH-300 · GitHub Copilot</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Activer le thème sombre">☾</button>
+      <p id="course-title" class="course"></p>
+      <h1>Questionnaire d’entraînement</h1>
+      <p class="program-version">Version 2026.12.04.0</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="loader" class="loader" aria-label="Chargement des questions">
+      <p id="load-status" role="status">Chargement des questions…</p>
+      <div id="file-panel" hidden>
+        <label for="question-file">Ouvrir questions.json</label>
+        <input id="question-file" type="file" accept=".json,application/json">
+      </div>
+    </section>
+    <noscript><p>Activez JavaScript dans votre navigateur pour utiliser le questionnaire.</p></noscript>
+
+    <section id="quiz" aria-label="Questionnaire" hidden>
+      <nav class="pagination pagination-top" aria-label="Pagination supérieure">
+        <h2 id="page-title" tabindex="-1"></h2>
+        <div class="page-controls">
+          <label for="page-select">Page</label>
+          <select id="page-select"></select>
+        </div>
+      </nav>
+      <p id="audit-legend" class="audit-legend" hidden>Les badges signalent des constats d’actualité. Ouvrez-les pour consulter leurs sources ; la validation suit le corrigé du PDF.</p>
+      <div id="questions"></div>
+      <nav class="pagination pagination-bottom" aria-label="Pagination inférieure">
+        <button id="previous" type="button" class="button secondary">← Précédente</button>
+        <span id="page-position"></span>
+        <button id="next" type="button" class="button secondary">Suivante →</button>
+      </nav>
+      <footer id="quiz-source" class="source-footer"></footer>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+name = "frontend-developer"
+description = "Implement changes to the static quiz frontend and verify affected behavior."
+model = "gpt-6-luna"
+model_reasoning_effort = "high"
+developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Developer section."
+
+[features]
+apps = false
+plugins = false

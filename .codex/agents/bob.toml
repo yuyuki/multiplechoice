@@ -1,0 +1,10 @@
+name = "Bob"
+description = "Coordinate questionnaire specialists and verify the completed work."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = "Read and follow .agents/skills/coordinate-questionnaire/SKILL.md."
+
+[features]
+apps = false
+plugins = false
+shell_tool = false

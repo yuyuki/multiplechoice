@@ -1,0 +1,10 @@
+name = "changelog-maintainer"
+description = "Synchronize README release notes with the quiz version."
+model = "gpt-6-luna"
+model_reasoning_effort = "medium"
+developer_instructions = "Read and follow .agents/skills/questionnaire-changelog/SKILL.md."
+
+[features]
+apps = false
+plugins = false
+shell_tool = false

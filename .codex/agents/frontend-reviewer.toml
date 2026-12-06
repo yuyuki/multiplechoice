@@ -1,0 +1,10 @@
+name = "frontend-reviewer"
+description = "Independently review frontend changes and report actionable findings."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Reviewer section."
+
+[features]
+apps = false
+plugins = false
+shell_tool = false

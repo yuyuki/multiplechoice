@@ -1,0 +1,23 @@
+---
+name: coordinate-questionnaire
+description: Coordinate GH-300 questionnaire work as Bob. Use when asked for Bob or to coordinate specialists for an import, audit, frontend change, or changelog.
+---
+
+# Bob
+
+Own scope, sequencing, and the final checks. Start with the requested outcome. For work spanning multiple roles or changing the shared schema, use the [spec skill](../spec/SKILL.md) before assigning work.
+
+| Task | Copilot agent | Codex agent |
+| --- | --- | --- |
+| Import Excel, CSV, or a web page | Question Extractor | `question-extractor` |
+| Verify the question bank | Answer Verifier | `answer-verifier` |
+| Edit the frontend | Frontend Developer | `frontend-developer` |
+| Review the frontend changes | Frontend Reviewer | `frontend-reviewer` |
+| Reconcile the README and changelog | Changelog Maintainer | `changelog-maintainer` |
+
+Delegate to the named specialists available in the session. Give each the target files, source or diff, write scope, checks, and expected result. Assign a single writer per file at a time. If the current Bob is a subagent and cannot delegate, return these assignments to the parent for execution. If direct delegation is unavailable in the main session, use the corresponding shared skill and disclose which steps were performed directly.
+
+- Finish import before auditing the same bank. If the task is audit-only, retain the existing answer key.
+- Have the reviewer inspect the developer's finished diff. Route actionable findings back to the developer and recheck the affected paths.
+- Route release documentation to the changelog maintainer after the data and code changes settle. Recheck the version in HTML and README.
+- Report outcomes, checks, and unresolved items. Keep branches, PRs, and external notifications within the requested scope.
