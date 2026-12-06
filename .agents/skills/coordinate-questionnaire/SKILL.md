@@ -18,6 +18,7 @@ Own scope, sequencing, and the final checks. Start with the requested outcome. F
 Delegate to the named specialists available in the session. Give each the target files, source or diff, write scope, checks, and expected result. Assign a single writer per file at a time. If the current Bob is a subagent and cannot delegate, return these assignments to the parent for execution. If direct delegation is unavailable in the main session, use the corresponding shared skill and disclose which steps were performed directly.
 
 - Finish import before auditing the same bank. If the task is audit-only, retain the existing answer key.
+- Before import, confirm the destination does not contain an existing questionnaire. Do not replace an existing bank without the user's explicit approval for that specific replacement. New questionnaires go in a separate, incremented filename (for example, `gh-300_2.json`), choosing the next unused increment as needed.
 - Have the reviewer inspect the developer's finished diff. Route actionable findings back to the developer and recheck the affected paths.
 - Route release documentation to the changelog maintainer after the data and code changes settle. Recheck the version in HTML and README.
 - Report outcomes, checks, and unresolved items. Keep branches, PRs, and external notifications within the requested scope.

@@ -1,23 +1,21 @@
-# GH-300 Practice Quiz
+# Questionnaire Practice Tool
 
-A static browser quiz for practicing GitHub Copilot concepts covered by GH-300. The bundled question bank includes 117 questions with answers, explanations, and references.
+A static browser app for importing question banks, creating questionnaires, and practicing with them. Question data is stored as JSON and can cover any subject.
 
 ## Run locally
 
-Open [src/index.html](src/index.html) in your browser and select [src/gh-300.json](src/gh-300.json) using the file picker. The French interface labels the picker “Ouvrir questions.json”. The quiz and answer key work offline. External references require internet access.
+Open [src/index.html](src/index.html) in your browser and select a questionnaire JSON file from `src/questionnaires/` using the file picker. The French interface labels the picker “Ouvrir questions.json”. The quiz and answer key work offline. External references require internet access.
 
-You can also serve the repository with Python using `python -m http.server 8000 --bind 127.0.0.1` and open [the quiz](http://127.0.0.1:8000/src/). To enable automatic loading, place a copy of the bundled bank at `src/questions.json`.
+A multiple-choice answer is correct when you select every correct option and no extra options. Your selections persist across pages until you reload. Audit badges show evidence about the answer key's accuracy or current applicability. Scoring follows the questionnaire's source answer key.
 
-A multiple-choice answer is correct when you select every correct option and no extra options. Your selections persist across pages until you reload. Audit badges show evidence about the answer key's accuracy or current applicability. Scoring follows the source answer key.
+## Create or import a questionnaire
 
-The bundled data comes from Brian Swiger's GH-300 GitHub Copilot Practice Question Bank, updated September 25, 2026. Its English questions, explanations, and references retain their source attribution.
+Questionnaires can be created from question sources such as spreadsheets, delimited text files, or web pages. Keep each questionnaire in its own JSON file under `src/questionnaires/`, preserving the source wording, ordering, answer key, explanations, and provenance where available. Use a distinct filename for each new questionnaire so an existing bank remains intact.
 
-## Validate question data
-
-VS Code applies [the schema](src/questionnaires.schema.jsonc) to the bundled bank, `src/questions.json`, and JSON files directly under `src/questionnaires/`. For a command-line check, install `jsonschema` in your Python environment with `python -m pip install jsonschema`, then run:
+The JSON format is documented in [the questionnaire schema](src/questionnaires.schema.jsonc). For a command-line check, install `jsonschema` in your Python environment with `python -m pip install jsonschema`, then run:
 
 ```sh
-python scripts/validate_questionnaire.py src/gh-300.json
+python scripts/validate_questionnaire.py src/questionnaires/<questionnaire>.json
 ```
 
 The validator checks the schema, unique question and option IDs, and whether every correct answer identifies an option on the same question.
@@ -33,5 +31,5 @@ Both use the [shared skills](.agents/skills/) and [project instructions](AGENTS.
 
 ### 2026.12.04.0
 
-- Documented the bundled question bank and the existing quiz and audit behavior.
-- Added the questionnaire schema, data validator, and shared Codex and GitHub Copilot workflows.
+- Documented the reusable questionnaire workflow and validation steps.
+- Clarified that each imported or created questionnaire should use its own file.
