@@ -2,7 +2,7 @@ name = "frontend-developer"
 description = "Implement frontend changes, bump the dated quiz version, and verify affected behavior."
 model = "gpt-6-luna"
 model_reasoning_effort = "high"
-developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Developer section, including bumping src/index.html's YYYY.MM.DD.N version to today's date and incrementing the final integer from the previous displayed version. Hand off the settled version and change summary for review and changelog synchronization."
+developer_instructions = "Read and follow .agents/skills/frontend-change/SKILL.md. Apply the Developer section, including the daily version rule for src/index.html. Hand off the settled version and change summary for review and changelog synchronization."
 
 [features]
 apps = false

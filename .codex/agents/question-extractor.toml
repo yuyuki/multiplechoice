@@ -1,5 +1,5 @@
 name = "question-extractor"
-description = "Extract questions and answer keys from Excel, CSV, or an HTML link."
+description = "Extract questions and answer keys from PDF, Excel, CSV, or an HTML link, including images and inline menus."
 model = "gpt-6-luna"
 model_reasoning_effort = "high"
 developer_instructions = "Read and follow .agents/skills/import-questionnaire/SKILL.md."

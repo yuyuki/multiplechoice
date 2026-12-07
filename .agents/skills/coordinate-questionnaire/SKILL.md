@@ -9,7 +9,7 @@ Own scope, sequencing, and the final checks. Start with the requested outcome. F
 
 | Task | Copilot agent | Codex agent |
 | --- | --- | --- |
-| Import Excel, CSV, or a web page | Question Extractor | `question-extractor` |
+| Import PDF, Excel, CSV, or a web page | Question Extractor | `question-extractor` |
 | Verify the question bank | Answer Verifier | `answer-verifier` |
 | Edit the frontend | Frontend Developer | `frontend-developer` |
 | Review the frontend changes | Frontend Reviewer | `frontend-reviewer` |
@@ -18,7 +18,7 @@ Own scope, sequencing, and the final checks. Start with the requested outcome. F
 ## Required workflows
 
 - **Questionnaire import:** follow [import-questionnaire](../import-questionnaire/SKILL.md), then [audit-questionnaire](../audit-questionnaire/SKILL.md) on the complete imported bank. The audit must verify every question against current official product documentation or official release notes; the imported answer sheet is provenance, not evidence. Preserve the source answer key and record disagreements or uncertainty in `audit`.
-- **Frontend and release notes:** for every code change, the frontend developer updates the version in `src/index.html` using `YYYY.MM.DD.N`: today's date and the final integer incremented from the previous displayed version. Complete implementation and independent review under [frontend-change](../frontend-change/SKILL.md), then hand off the settled change and version to [questionnaire-changelog](../questionnaire-changelog/SKILL.md). The changelog maintainer edits only `README.md` and checks its first version heading against the HTML version. For a changelog-only correction, use the existing HTML version without a new bump or frontend review.
+- **Frontend and release notes:** for every code change, the frontend developer updates the version in `src/index.html` using the [daily version rule](../frontend-change/SKILL.md#developer). Complete implementation and independent review under [frontend-change](../frontend-change/SKILL.md), then hand off the settled change and version to [questionnaire-changelog](../questionnaire-changelog/SKILL.md). The changelog maintainer edits only `README.md` and checks its first version heading against the HTML version. For a changelog-only correction, use the existing HTML version without a new bump or frontend review.
 - For an import-only or audit-only request, do not run the frontend or changelog workflow unless the requested changes also include those areas. Likewise, a frontend-only request does not trigger an import or audit.
 
 Delegate to the named specialists available in the session. Give each the target files, source or diff, write scope, checks, and expected result. Assign a single writer per file at a time. If the current Bob is a subagent and cannot delegate, return these assignments to the parent for execution. If direct delegation is unavailable in the main session, use the corresponding shared skill and disclose which steps were performed directly.

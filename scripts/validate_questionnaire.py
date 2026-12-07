@@ -4,6 +4,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from jsonschema import Draft7Validator, FormatChecker
 
@@ -29,6 +30,18 @@ def read_json(path):
         return json.load(file, object_pairs_hook=unique_object, parse_constant=reject_constant)
 
 
+def valid_image_source(source):
+    if source.startswith("data:"):
+        return len(source.split(",", 1)[1]) % 4 == 0
+
+    try:
+        image_url = urlsplit(source)
+        port = image_url.port
+        return bool(image_url.hostname) and (port is None or 0 <= port <= 65535)
+    except ValueError:
+        return False
+
+
 def check_ids(questions):
     question_ids = set()
     for question in questions:
@@ -43,6 +56,27 @@ def check_ids(questions):
         missing = sorted(set(question["correctAnswers"]).difference(option_ids))
         if missing:
             yield f"Question {question_id}: unknown correct answer IDs: {', '.join(missing)}"
+
+        menus = []
+        for block in question.get("content", []):
+            if block["type"] == "image" and not valid_image_source(block["src"]):
+                yield f"Question {question_id}: invalid image source"
+            if block["type"] == "configuration":
+                menus.extend(
+                    segment
+                    for line in block["lines"]
+                    for segment in line
+                    if isinstance(segment, dict)
+                )
+        if menus:
+            menu_ids = [option_id for menu in menus for option_id in menu["optionIds"]]
+            if len(menu_ids) != len(option_ids) or set(menu_ids) != set(option_ids):
+                yield f"Question {question_id}: each option must belong to exactly one menu"
+
+            correct_ids = set(question["correctAnswers"])
+            for menu in menus:
+                if len(correct_ids.intersection(menu["optionIds"])) != 1:
+                    yield f"Question {question_id}: menu {menu['label']!r} must have exactly one correct option"
 
 
 def main():

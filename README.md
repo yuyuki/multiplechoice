@@ -4,13 +4,13 @@ A static browser app for importing question banks, creating questionnaires, and 
 
 ## Run locally
 
-Open [src/index.html](src/index.html) in your browser and select a questionnaire JSON file from `src/questionnaires/` using the file picker. The French interface labels the picker “Ouvrir questions.json”. The quiz and answer key work offline. External references require internet access.
+Open [src/index.html](src/index.html) in your browser and select a questionnaire JSON file from `src/questionnaires/` using the file picker. The French interface labels the picker “Ouvrir questions.json”. The quiz and answer key work offline. Embedded images render offline, while image URLs and external references require internet access.
 
-A multiple-choice answer is correct when you select every correct option and no extra options. Your selections persist across pages until you reload. Audit badges show evidence about the answer key's accuracy or current applicability. Scoring follows the questionnaire's source answer key.
+A multiple-choice answer is correct when you select every correct option and no extra options. For questions with inline menus, every menu must match its source answer. Your selections persist across pages until you reload. Audit badges show evidence about the answer key's accuracy or current applicability. Scoring follows the questionnaire's source answer key.
 
 ## Create or import a questionnaire
 
-Questionnaires can be created from question sources such as spreadsheets, delimited text files, or web pages. Keep each questionnaire in its own JSON file under `src/questionnaires/`, preserving the source wording, ordering, answer key, explanations, and provenance where available. Use a distinct filename for each new questionnaire so an existing bank remains intact.
+Questionnaires can be created from PDFs, spreadsheets, delimited text files, or web pages. Questions can include Markdown formatting and fenced code, images, and inline dropdowns within configuration text. Preserve the source wording, order, answer key, explanations, and provenance when creating a questionnaire in its own JSON file under `src/questionnaires/`. Use a distinct filename for each new questionnaire so an existing bank remains intact. See the [JSON format instructions](.github/instructions/json.instructions.md) for image and menu details.
 
 The JSON format is documented in [the questionnaire schema](src/questionnaires.schema.jsonc). For a command-line check, install `jsonschema` in your Python environment with `python -m pip install jsonschema`, then run:
 
@@ -28,6 +28,11 @@ The validator checks the schema, unique question and option IDs, and whether eve
 Both use the [shared skills](.agents/skills/) and [project instructions](AGENTS.md). Model availability depends on your client and subscription. Copilot profiles restrict tools by role. Codex roles inherit session permissions and MCP access, and their profiles disable supported capabilities where practical. The import and audit workflows use built-in tools and require web access for online sources.
 
 ## Changelog
+
+### 2026.12.07
+
+- Added Markdown, images, and inline dropdowns in configuration questions.
+- Added PDF question preparation guidance and documented that all inline menus must be answered correctly.
 
 ### 2026.12.06.2
 

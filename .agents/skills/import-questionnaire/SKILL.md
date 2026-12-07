@@ -1,6 +1,6 @@
 ---
 name: import-questionnaire
-description: Extract an existing question bank from Excel, CSV, or an HTML link into the GH-300 questionnaire JSON format.
+description: Extract an existing question bank from PDF, Excel, CSV, or an HTML link into the questionnaire JSON format.
 ---
 
 # Import a question bank
@@ -12,6 +12,7 @@ Before writing, inspect the target path and existing questionnaire banks. Never 
 - Excel: inspect workbook sheets and headers using a read-only spreadsheet reader, including any separate answer key sheet. Read values without running macros or following external workbook links.
 - CSV: use a CSV parser that handles quoting and multiline fields. Determine the delimiter and encoding from the input.
 - HTML: fetch the supplied HTTP(S) page and extract the relevant question and answer sections without executing scripts. If a necessary section is inaccessible, identify it.
+- PDF: inspect the rendered question and answer pages. Use text extraction or OCR as a starting point and verify the result visually. Transcribe textual captures as fenced Markdown code, keeping whitespace and punctuation. Preserve graphics as image blocks with alternative text. Reconstruct dropdowns as configuration blocks, preserving line order, indentation, option order and each menu's answer from the source key. Record source page numbers and flag unclear text, choices or answer markings.
 
 Preserve order, original wording, stable IDs, and provenance. Map every correct answer to its option ID and retain multiple correct answers. Use an empty reference list if the source provides no reference. Report rows whose required answers or explanations cannot be recovered, with their original location. Surface ambiguous mappings before encoding them.
 
