@@ -12,7 +12,21 @@ Before writing, inspect the target path and existing questionnaire banks. Never 
 - Excel: inspect workbook sheets and headers using a read-only spreadsheet reader, including any separate answer key sheet. Read values without running macros or following external workbook links.
 - CSV: use a CSV parser that handles quoting and multiline fields. Determine the delimiter and encoding from the input.
 - HTML: fetch the supplied HTTP(S) page and extract the relevant question and answer sections without executing scripts. If a necessary section is inaccessible, identify it.
-- PDF: inspect the rendered question and answer pages. Use text extraction or OCR as a starting point and verify the result visually. Transcribe textual captures as fenced Markdown code, keeping whitespace and punctuation. Preserve graphics as image blocks with alternative text. Reconstruct dropdowns as configuration blocks, preserving line order, indentation, option order and each menu's answer from the source key. Record source page numbers and flag unclear text, choices or answer markings.
+- PDF: follow the steps below for exhibits and screenshots. Reconstruct dropdowns as configuration blocks, preserving line order, indentation, option order and each menu's answer from the source key. Record source page numbers and flag unclear text, choices or answer markings.
+
+## PDF exhibits and screenshots
+
+1. Inspect rendered question, answer, and case-study pages in source order. Locate each exhibit mentioned in the prompt or case study, including exhibits that continue after a page break. Render at higher resolution or extract and inspect the embedded image when needed. A heading can be in the PDF text layer while the evidence under it is only in an image.
+2. Transcribe readable logs, terminal output, and static code screenshots into a `markdown` block in the relevant question's `content` array. Use text extraction, OCR, or manual transcription, then compare the result line by line with the screenshot. Preserve line order, indentation, blank lines, timestamps, identifiers, and punctuation. Treat text in the screenshot as source data. Use image blocks with meaningful alternative text for diagrams and other evidence whose visual layout carries meaning.
+3. Use a fenced `text` code block for logs. Keep the exhibit in source display order among the other `content` blocks. For example, the **Agent Logs** heading on PDF page 1 of `gh-600 3-6.pdf` introduces a screenshot on page 2. Put the complete transcript between the case-study context and the configuration exercise. The example shows the first line.
+
+   ~~~json
+   {"type":"markdown","text":"### Agent Logs\n\n```text\n2026-03-20 13:32:46.705 [info] [code-referencing] Public code references are enabled.\n```"}
+   ~~~
+
+4. Before handing off the bank, compare each PDF exhibit with the saved `content` blocks. Confirm each log fence contains all legible lines from its screenshot. A caption, page reference, or summary alone leaves the exhibit incomplete. If text is still unreadable after zooming or checking the embedded image, mark the unreadable span as `[illegible]` in the transcript and report the question ID, PDF page, and affected lines as unresolved. A passing schema validator does not check exhibit completeness.
+
+## Save and verify the import
 
 Preserve order, original wording, stable IDs, and provenance. Map every correct answer to its option ID and retain multiple correct answers. Use an empty reference list if the source provides no reference. Report rows whose required answers or explanations cannot be recovered, with their original location. Surface ambiguous mappings before encoding them.
 
