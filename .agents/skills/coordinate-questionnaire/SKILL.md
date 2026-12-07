@@ -11,6 +11,7 @@ Own scope, sequencing, and the final checks. Start with the requested outcome. F
 | --- | --- | --- |
 | Import PDF, Excel, CSV, or a web page | Question Extractor | `question-extractor` |
 | Verify the question bank | Answer Verifier | `answer-verifier` |
+| Resume a failed import review | Question Extraction Reviewer | `question-extraction-reviewer` |
 | Edit the frontend | Frontend Developer | `frontend-developer` |
 | Review the frontend changes | Frontend Reviewer | `frontend-reviewer` |
 | Reconcile the README and changelog | Changelog Maintainer | `changelog-maintainer` |
@@ -31,3 +32,11 @@ For every delegation, first name the exact configured agent to the requester and
 - Have the reviewer inspect the developer's finished diff. Route actionable findings back to the developer and recheck the affected paths.
 - Route release documentation to the changelog maintainer after the data and code changes settle. Recheck the version in HTML and README.
 - Report outcomes, checks, and unresolved items. Keep branches, PRs, and external notifications within the requested scope.
+
+## Recover an import review
+
+When a source comparison or answer audit fails, is interrupted, or leaves material doubts, keep the extraction and its inventory. Record the affected question IDs, the failed check, and the available evidence. If the review stopped before identifying affected questions, use the inventory to find the questions with outstanding checks.
+
+Give the affected questions to the Question Extraction Reviewer for an independent second pass. Provide the original source or official references as appropriate, the saved extraction, the inventory, and any findings from the first pass. The reviewer works read-only and reports findings by question ID and source location. For extraction issues, compare the affected prompts, choices, exhibits and source answers against the original. For audit issues, check the affected answers against current official documentation or release notes and report the supporting URLs. If the configured reviewer is unavailable, use a fresh extraction or audit reviewer with a more capable model if the session supports it. Otherwise complete the outstanding checks directly where the source is accessible and disclose the fallback.
+
+Route concrete extraction fixes to the Question Extractor and audit-field updates to the Answer Verifier. Apply fixes to the working copy, recheck affected questions, and validate the resulting JSON. If the second pass cannot resolve an item, report the question, source location, and reason it remains pending. Keep the saved extraction and inventory available for another attempt.
