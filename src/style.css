@@ -39,10 +39,13 @@ a { color: var(--accent); text-underline-offset: .15em; }
   border-bottom: .28rem solid #7565cc;
 }
 .masthead .wrap { position: relative; }
-.theme-toggle {
+.settings-menu {
   position: absolute;
   top: 0;
   right: 0;
+  z-index: 5;
+}
+.settings-toggle, .theme-toggle {
   display: grid;
   width: 2.7rem;
   height: 2.7rem;
@@ -56,7 +59,35 @@ a { color: var(--accent); text-underline-offset: .15em; }
   line-height: 1;
   cursor: pointer;
 }
-.theme-toggle:hover { background: #554b76; }
+.settings-toggle:hover, .theme-toggle:hover { background: #554b76; }
+.settings-panel {
+  position: absolute;
+  top: calc(100% + .55rem);
+  right: 0;
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 1rem;
+  border: 1px solid #8279a8;
+  border-radius: .7rem;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: 0 .5rem 1.5rem #0005;
+}
+.settings-panel h2 { margin: 0 0 .75rem; font-size: 1.05rem; }
+.settings-panel .theme-toggle {
+  display: flex;
+  width: auto;
+  height: auto;
+  min-height: 2.5rem;
+  justify-content: center;
+  padding: .35rem .7rem;
+  border-color: #8279a8;
+  border-radius: .45rem;
+  color: #fff;
+  background: #403860;
+  font-size: .95rem;
+}
+.setting-option { display: flex; align-items: flex-start; gap: .55rem; margin-top: .9rem; color: var(--ink); font-size: .92rem; line-height: 1.4; }
+.setting-option input { margin-top: .2rem; accent-color: var(--accent); }
 .masthead h1 {
   margin: 0;
   font-size: clamp(1.75rem, 5vw, 3.05rem);

@@ -7,15 +7,31 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
   <script src="vendor/markdown-it.min.js" defer></script>
+  <script src="js/app-core.js" defer></script>
+  <script src="js/app-settings.js" defer></script>
+  <script src="js/app-questionnaire.js" defer></script>
+  <script src="js/app-renderer.js" defer></script>
+  <script src="js/app-navigation.js" defer></script>
+  <script src="js/app-loader.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Activer le thème sombre">☾</button>
+      <div class="settings-menu">
+        <button id="settings-toggle" class="settings-toggle" type="button" aria-label="Ouvrir les options" title="Options" aria-expanded="false" aria-controls="settings-panel">⚙</button>
+        <section id="settings-panel" class="settings-panel" aria-label="Options" hidden>
+          <h2>Options</h2>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Activer le thème sombre">☾ Thème</button>
+          <label class="setting-option" for="auto-scroll-toggle">
+            <input id="auto-scroll-toggle" type="checkbox" checked>
+            <span>Défiler à la question suivante après une bonne réponse</span>
+          </label>
+        </section>
+      </div>
       <p id="course-title" class="course"></p>
       <h1>Questionnaire d’entraînement</h1>
-      <p class="program-version">Version 2026.12.07</p>
+      <p class="program-version">Version 2026.12.12.1</p>
       <button id="mistakes-toggle" class="button mistakes-toggle" type="button" aria-pressed="false" hidden>Revoir mes erreurs</button>
     </div>
   </header>

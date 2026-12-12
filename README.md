@@ -29,6 +29,14 @@ Both use the [shared skills](.agents/skills/) and [project instructions](AGENTS.
 
 ## Changelog
 
+### 2026.12.12.1
+
+- Split the JavaScript into files by responsibility while retaining classic deferred scripts and the no-build local-file workflow.
+
+### 2026.12.12
+
+- Added a settings panel for the theme and a saved auto-scroll preference, synchronized across tabs; auto-scroll is skipped for questions with audit findings.
+
 ### 2026.12.07
 
 - Added Markdown, images, and inline dropdowns in configuration questions.
